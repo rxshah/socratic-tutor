@@ -1,0 +1,20 @@
+{
+  "name": "socratic-tutor",
+  "displayName": "Socratic tutor",
+  "version": "1.0.0",
+  "description": "Structured Socratic tutoring with a skill map, spaced review, and a final test.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/socratic-tutor",
+  "repository": "https://github.com/rxshah/socratic-tutor",
+  "license": "MIT",
+  "keywords": [
+    "socratic-tutor",
+    "tutoring",
+    "skill-map",
+    "spaced-review"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

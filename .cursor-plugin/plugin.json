@@ -16,5 +16,6 @@
     "spaced-review"
   ],
   "category": "productivity",
+  "logo": "assets/icon.png",
   "skills": "./skills/"
 }

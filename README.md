@@ -1,5 +1,7 @@
 # Socratic tutor
 
+<img src="assets/icon.png" width="128">
+
 Socratic tutor is the skill a Grok Bot loads when the user asks to be taught, quizzed, or drilled to mastery on a topic. It places the user with a short diagnostic, keeps a skill map at levels 0-5, interleaves spaced review, and ends with a mixed assessment.
 
 It is not for a one-off "explain X" or "what is X" question. If intent is unclear, the skill asks once before starting.
